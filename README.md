@@ -28,7 +28,11 @@ degrees of modulation available based on value of modulation index.
 1) Under modulation : m<1, Em < Ec 
 2) Critical modulation: m-1, Em = Ec 
 3) Over modulation: m>1, Em > Ec 
-Note: Keep all the switch faults in off position 
+Note: Keep all the switch faults in off position
+# Code
+<img width="1431" height="1600" alt="WhatsApp Image 2026-12-29 at 8 23 05 AM" src="https://github.com/user-attachments/assets/b7a15b91-7110-45a1-a0ed-b6f420b85b69" />
+<img width="1524" height="1043" alt="WhatsApp Image 2026-12-29 at 8 23 04 AM" src="https://github.com/user-attachments/assets/1ee6c384-112e-4b7a-9da9-7c785d0bc892" />
+
 # Algorithm  
 1. Define Parameters 
 First, define the parameters for your signals: 
@@ -59,12 +63,23 @@ PROCEDURE
  Type your code in New Editor 
  Save the file 
 # TABULATION
+<img width="1599" height="641" alt="WhatsApp Image 2026-12-29 at 8 23 04 AM (1)" src="https://github.com/user-attachments/assets/9ae6dad2-6e63-47fe-8741-8d31de254df5" />
+
 
 # CALCULATION
+<img width="1018" height="1600" alt="WhatsApp Image 2026-12-29 at 8 23 04 AM (2)" src="https://github.com/user-attachments/assets/fc1b554e-d7e0-44f6-ae6a-7455832c31ed" />
+<img width="1600" height="1013" alt="WhatsApp Image 2026-12-29 at 8 23 03 AM" src="https://github.com/user-attachments/assets/3154da17-8c54-4384-a4d8-f6f43ddc0323" />
 
 # MODEL GRAPH 
+<img width="1600" height="899" alt="WhatsApp Image 2026-12-29 at 8 23 03 AM (1)" src="https://github.com/user-attachments/assets/71dbc9aa-16d0-4f34-bc4d-af4319bca3a8" />
+# Mark split up
+<img width="1600" height="753" alt="WhatsApp Image 2026-12-29 at 8 23 03 AM (2)" src="https://github.com/user-attachments/assets/b2afff07-e53f-4a4a-86dc-15fba3db5fb2" />
+
+
 
 # RESULT
+<img width="1600" height="677" alt="WhatsApp Image 2026-12-29 at 8 23 03 AM (3)" src="https://github.com/user-attachments/assets/ea8539c7-0a32-4e41-b2ca-6968f87dc1fe" />
+
 
 
 
